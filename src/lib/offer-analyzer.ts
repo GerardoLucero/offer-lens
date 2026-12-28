@@ -75,7 +75,7 @@ Return JSON only:
   "verdict": "2-3 sentence honest assessment",
   "recommendation": "accept | negotiate | decline | investigate"
 }`,
-    maxTokens: 1500,
+    maxOutputTokens: 1500,
   })
 
   try {
